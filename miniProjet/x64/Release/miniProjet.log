@@ -1,0 +1,21 @@
+﻿  Background.cpp
+C:\Users\Lenovo\Desktop\JeuxVid\SminiProjet\miniProjet\Background.h(1,10): error C1014: fichiers Include trop nombreux : profondeur = 1024
+  (compiler le fichier source 'Background.cpp')
+  
+  CollisionManager.cpp
+C:\Users\Lenovo\Desktop\JeuxVid\SminiProjet\miniProjet\CollisionManager.h(3,10): error C1083: Impossible d'ouvrir le fichier include : 'Player.h' : No such file or directory
+  (compiler le fichier source 'CollisionManager.cpp')
+  
+  Game.cpp
+C:\Users\Lenovo\Desktop\JeuxVid\SminiProjet\miniProjet\Background.h(1,10): error C1014: fichiers Include trop nombreux : profondeur = 1024
+  (compiler le fichier source 'Game.cpp')
+  
+  Hud.cpp
+  main.cpp
+C:\Users\Lenovo\Desktop\JeuxVid\SminiProjet\miniProjet\Background.h(1,10): error C1014: fichiers Include trop nombreux : profondeur = 1024
+  (compiler le fichier source 'main.cpp')
+  
+  Menu.cpp
+  Obstacle.cpp
+  ObstacleManager.cpp
+  Player.cpp
